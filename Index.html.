@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Island FX - Premium Trading Bot</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#0f0f0f;
+    color:white;
+}
+
+header{
+    background:black;
+    border-bottom:2px solid #d4af37;
+    padding:20px;
+}
+
+.logo{
+    color:#d4af37;
+    font-size:36px;
+    font-weight:bold;
+}
+
+.hero{
+    text-align:center;
+    padding:100px 20px;
+}
+
+.hero h1{
+    color:#d4af37;
+    font-size:60px;
+}
+
+.hero p{
+    font-size:20px;
+    margin-top:20px;
+    color:#cccccc;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:30px;
+    background:#d4af37;
+    color:black;
+    padding:15px 35px;
+    text-decoration:none;
+    font-weight:bold;
+    border-radius:10px;
+}
+
+.features{
+    padding:80px 20px;
+}
+
+.features h2{
+    text-align:center;
+    color:#d4af37;
+    margin-bottom:40px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:#1b1b1b;
+    padding:25px;
+    border:1px solid #d4af37;
+    border-radius:15px;
+}
+
+.card h3{
+    color:#d4af37;
+    margin-bottom:10px;
+}
+
+.dashboard{
+    padding:80px 20px;
+    text-align:center;
+}
+
+.dashboard img{
+    width:90%;
+    max-width:1200px;
+    border:2px solid #d4af37;
+    border-radius:15px;
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    border-top:1px solid #333;
+    color:#999;
+}
+
+</style>
+
+</head>
+<body>
+
+<header>
+    <div class="logo">ISLAND FX</div>
+</header>
+
+<section class="hero">
+    <h1>Premium Trading Intelligence</h1>
+    <p>
+        Smart Mode • Ultra Sniper Mode • Trend Rider • High Confidence Trading
+    </p>
+
+    <a href="#" class="btn">Get Started</a>
+</section>
+
+<section class="features">
+
+    <h2>Features</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <h3>Smart Mode</h3>
+            <p>Automatically detects market conditions and adapts strategy.</p>
+        </div>
+
+        <div class="card">
+            <h3>Ultra Sniper Mode</h3>
+            <p>High precision entries with strict confirmation filters.</p>
+        </div>
+
+        <div class="card">
+            <h3>Trend Rider</h3>
+            <p>Stay in winning trades longer with trend-following logic.</p>
+        </div>
+
+        <div class="card">
+            <h3>Live Market Scanner</h3>
+            <p>Monitor Forex, Gold, Crypto and Indices in real time.</p>
+        </div>
+
+        <div class="card">
+            <h3>Martingale</h3>
+            <p>Optional 1.35x recovery system with risk controls.</p>
+        </div>
+
+        <div class="card">
+            <h3>Advanced Statistics</h3>
+            <p>Track win rate, streaks, profits and performance.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="dashboard">
+
+    <h2 style="color:#d4af37;margin-bottom:20px;">
+        Island FX Dashboard
+    </h2>
+
+    <p>
+        Replace this image with your dashboard screenshot.
+    </p>
+
+</section>
+
+<footer>
+    © 2026 Island FX. All Rights Reserved.
+</footer>
+
+</body>
+</html>
